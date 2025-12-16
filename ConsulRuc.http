@@ -1,0 +1,6 @@
+@ConsulRuc_HostAddress = http://localhost:5278
+
+GET {{ConsulRuc_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

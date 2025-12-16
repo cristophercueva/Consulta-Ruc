@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "TMR012Ma98c=",
+  "success": true,
+  "projectFilePath": "d:\\CUEVA\\SCRIPTS\\ConsulRuc\\ConsulRuc.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\UCV\\.nuget\\packages\\htmlagilitypack\\1.11.72\\htmlagilitypack.1.11.72.nupkg.sha512",
+    "C:\\Users\\UCV\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.2\\microsoft.aspnetcore.openapi.9.0.2.nupkg.sha512",
+    "C:\\Users\\UCV\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
